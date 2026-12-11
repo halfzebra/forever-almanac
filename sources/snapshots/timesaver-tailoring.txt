@@ -1,319 +1,325 @@
-WoW Forever Tailoring Leveling Guide 1-300: from 262g | Timesaver Your skill Target Gold in your bags
-Region US EU Faction Alliance Horde Optimize for Cheapest Most profitable Include vendor, drop and quest
-recipes Off: trainer recipes only, the same for both factions. On: also patterns from Alliance vendors
-and quests, and drop patterns listed on the auction house. Route 1–300 Crafts 452 Reagents ≥ 249 249
-gold Training 13 31 13 gold 31 silver Total ≥ 262 262 gold Selling the crafts 6,365 6,365 gold Net after
-selling + 6,103 +6,103 gold Type the gold in your bags to see if it covers the route. Median prices on
-the US Alliance auction house , all WoW Forever realms, scanned Nov 23, 2026, 6:25 PM UTC . Training
-= recipe training, patterns and profession ranks (Apprentice, Journeyman, Expert, Artisan) . Selling
-= the auction house median of each crafted item minus the 5% auction house cut; crafts with fewer than
-10 listed sell for nothing. Cheapest picks the recipe with the lowest cost per skill point. 1 reagent
-is not on the auction house yet, so the total is a lower bound. Tailoring leveling route 1 – 300 Tailoring
-route on the US Alliance auction house : skill range, recipe, crafts, reagents and cost Skill Craft Reagents
-Cost Apprentice · train at 1 , up to 75 · 10 10 copper 1 – 39 × 39 Brown Linen Shirt Trainer × 39 Bolt
-of Linen Cloth × 39 Coarse Thread Vendor ≈ 27 30 27 silver 30 copper sells for 37 5 37 silver 5 copper
-39 – 43 × 5 Simple Linen Pants Trainer × 5 Bolt of Linen Cloth × 5 Coarse Thread Vendor ≈ 3 50 3 silver
-50 copper sells for 3 30 3 silver 30 copper 43 – 79 × 67 Linen Belt Trainer · 50 50 copper × 67 Bolt
-of Linen Cloth × 67 Coarse Thread Vendor ≈ 47 40 47 silver 40 copper sells for 13 40 13 silver 40 copper
-Journeyman · train at 50 , up to 150 · 5 5 silver 79 – 86 × 20 Reinforced Linen Cape Trainer · 2 2 silver
-× 40 Bolt of Linen Cloth × 60 Coarse Thread Vendor ≈ 32 32 silver sells for 53 53 silver 86 – 100 × 30
-Simple Kilt Trainer · 3 3 silver × 120 Bolt of Linen Cloth × 30 Fine Thread ≈ 1 4 1 gold 4 silver sells
-for 51 90 51 silver 90 copper 100 – 116 × 19 Bolt of Silk Cloth Trainer · 5 5 silver × 76 Silk Cloth
-≈ 1 63 1 gold 63 silver sells for 1 62 1 gold 62 silver 116 – 124 × 9 Bright Yellow Shirt Vendor · Danielle
-Zipstitch, Duskwood · 8 8 silver × 9 Bolt of Silk Cloth × 9 Yellow Dye × 9 Fine Thread ≈ 1 42 1 gold
-42 silver sells for 67 50 67 silver 50 copper 124 – 135 × 13 Azure Silk Hood Trainer · 6 6 silver × 26
-Bolt of Silk Cloth × 26 Blue Dye Vendor × 13 Fine Thread ≈ 2 65 2 gold 65 silver sells for 1 59 1 gold
-59 silver 135 – 147 × 13 Formal White Shirt Trainer · 4 50 4 silver 50 copper × 39 Bolt of Silk Cloth
-× 26 Bleach Vendor × 13 Fine Thread ≈ 3 74 3 gold 74 silver sells for 67 86 67 silver 86 copper 147 –
-174 × 32 Azure Silk Cloak Vendor · Brienna Starglow, Feralas · 15 15 silver × 96 Bolt of Silk Cloth ×
-64 Blue Dye Vendor × 64 Fine Thread ≈ 9 73 9 gold 73 silver sells for 7 29 7 gold 29 silver Expert ·
-train at 125 , up to 225 · 50 50 silver 174 – 185 × 12 Crimson Silk Pantaloons Trainer · 30 30 silver
-× 48 Bolt of Silk Cloth × 24 Red Dye Vendor × 24 Silken Thread Vendor ≈ 5 93 5 gold 93 silver sells for
-2 78 2 gold 78 silver 185 – 191 × 9 White Bandit Mask Pattern on the AH · 65 98 65 silver 98 copper ×
-9 Bolt of Mageweave × 9 Bleach Vendor × 9 Heavy Silken Thread ≈ 4 93 4 gold 93 silver sells for 7 43
-7 gold 43 silver 191 – 196 × 7 Black Mageweave Vest Trainer · 36 36 silver × 14 Bolt of Mageweave × 21
-Silken Thread Vendor ≈ 5 47 5 gold 47 silver sells for 3 89 3 gold 89 silver 196 – 205 × 11 Black Mageweave
-Gloves Trainer · 50 50 silver × 22 Bolt of Mageweave × 22 Heavy Silken Thread ≈ 10 88 10 gold 88 silver
-sells for 4 38 4 gold 38 silver 205 – 215 × 17 Bolt of Runecloth Trainer · 1 1 gold × 85 Runecloth ≈
-6 48 6 gold 48 silver sells for 5 16 5 gold 16 silver 215 – 230 × 16 Runecloth Belt Trainer · 1 1 gold
-× 48 Bolt of Runecloth × 16 Rune Thread ≈ 24 3 24 gold 3 silver sells for 14 24 14 gold 24 silver Artisan
-· train at 200 , up to 300 · 5 5 gold 230 – 299 × 130 Mooncloth Vendor · Qia, Winterspring · 2 2 gold
-× 260 Felcloth ≈ 153 153 gold sells for 6,299 6,299 gold 299 – 300 × 3 Felcloth Shoulders Pattern on
-the AH · 1 49 1 gold 49 silver × 21 Bolt of Runecloth × 18 Felcloth × 12 Demonic Rune Not on the AH yet
-× 12 Rugged Leather × 6 Rune Thread ≥ 24 17 24 gold 17 silver sells for 14 25 14 gold 25 silver Shopping
-list 1 – 300 Every reagent for the Tailoring route, with quantity and price Reagent Qty Each Subtotal
-Where Felcloth 57 99 57 silver 99 copper each · Auction house 278 57 99 57 silver 99 copper 162 162 gold
-Auction house Bolt of Runecloth 32 32 silver each · Auction house 69 32 32 silver 22 8 22 gold 8 silver
-Auction house Bolt of Silk Cloth 8 99 8 silver 99 copper each · Auction house 218 8 99 8 silver 99 copper
-19 59 19 gold 59 silver Auction house Bolt of Mageweave 29 29 silver each · Auction house 45 29 29 silver
-13 5 13 gold 5 silver Auction house Rune Thread 47 98 47 silver 98 copper each · Auction house 22 47
-98 47 silver 98 copper 10 55 10 gold 55 silver Auction house Heavy Silken Thread 18 21 18 silver 21 copper
-each · Auction house 31 18 21 18 silver 21 copper 5 64 5 gold 64 silver Auction house Runecloth 6 45
-6 silver 45 copper each · Auction house 85 6 45 6 silver 45 copper 5 48 5 gold 48 silver Auction house
-Rugged Leather 21 98 21 silver 98 copper each · Auction house 12 21 98 21 silver 98 copper 2 63 2 gold
-63 silver Auction house Silken Thread 5 5 silver each · Vendor 45 5 5 silver 2 25 2 gold 25 silver Vendor
-Bolt of Linen Cloth 60 60 copper each · Auction house 271 60 60 copper 1 62 1 gold 62 silver Auction
-house Silk Cloth 2 9 2 silver 9 copper each · Auction house 76 2 9 2 silver 9 copper 1 58 1 gold 58 silver
-Auction house Fine Thread 99 99 copper each · Auction house 129 99 99 copper 1 27 1 gold 27 silver Auction
-house Blue Dye 50 50 copper each · Vendor 90 50 50 copper 45 45 silver Vendor Yellow Dye 4 94 4 silver
-94 copper each · Auction house 9 4 94 4 silver 94 copper 44 46 44 silver 46 copper Auction house Coarse
-Thread 10 10 copper each · Vendor 171 10 10 copper 17 10 17 silver 10 copper Vendor Red Dye 50 50 copper
-each · Vendor 24 50 50 copper 12 12 silver Vendor Bleach 25 25 copper each · Vendor 35 25 25 copper 8
-75 8 silver 75 copper Vendor Demonic Rune Not on the AH yet 12 — — Not on the AH yet Reagents (priced)
-249 249 gold Recipe training and patterns 7 75 7 gold 75 silver Profession ranks (Apprentice, Journeyman,
-Expert, Artisan) 5 55 5 gold 55 silver Total (lower bound) 262 262 gold Make gold with Tailoring Live
-on the US Alliance auction house ; switch region and faction in the calculator above. Tailoring cooldowns
-Crafts you can only make once per cooldown. Profit is the auction median of what you make, minus the
-5% cut, minus the reagents; per week assumes you cast the moment it is ready. Characters Profession cooldowns:
-reagent cost, sale value and profit per cast and per week Cooldown Reagents Sells for Profit / cast Per
-week Mooncloth from 2× Felcloth · Tailoring · every 4 days Reagents 1 15 1 gold 15 silver Sells for 48
-45 48 gold 45 silver Profit / cast + 47 29 +47 gold 29 silver Per week + 83 63 +83 gold 63 silver Craft
-and sell to a vendor Crafts that a vendor buys for more than the reagents cost on the auction house right
-now. No listing fee, no waiting; the signal flips to sell the mats as soon as the reagents get dearer
-than the vendor price. Nothing pays at the vendor right now: sell the mats. The closest crafts and the
-price they need: Craft and sell to a vendor: reagent cost at auction prices, vendor price and profit
-Craft Reagents Vendor pays Profit Signal Linen Bag skill 5 Reagents 2 10 2 silver 10 copper Vendor pays
-2 2 silver Profit − 10 minus 10 copper Sell the mats pays while Bolt of Linen Cloth ≤ 56 56 copper Blue
-Linen Vest skill 35 Reagents 2 40 2 silver 40 copper Vendor pays 1 61 1 silver 61 copper Profit − 79
-minus 79 copper Sell the mats pays while Bolt of Linen Cloth ≤ 33 33 copper Red Linen Vest skill 35 Reagents
-2 40 2 silver 40 copper Vendor pays 1 60 1 silver 60 copper Profit − 80 minus 80 copper Sell the mats
-pays while Bolt of Linen Cloth ≤ 33 33 copper Blue Linen Robe skill 45 Reagents 3 60 3 silver 60 copper
-Vendor pays 2 43 2 silver 43 copper Profit − 1 17 minus 1 silver 17 copper Sell the mats pays while Bolt
-of Linen Cloth ≤ 30 30 copper Red Linen Bag skill 50 Reagents 3 89 3 silver 89 copper Vendor pays 2 50
-2 silver 50 copper Profit − 1 39 minus 1 silver 39 copper Sell the mats pays while Bolt of Linen Cloth
-≤ 25 25 copper Azure Stormsewn Leggings skill 60 Reagents 3 20 3 silver 20 copper Vendor pays 1 60 1
-silver 60 copper Profit − 1 60 minus 1 silver 60 copper Sell the mats pays while Bolt of Linen Cloth
-≤ 28 28 copper Ways to Tailoring 300 Cheapest Farm it yourself 13 31 13 gold 31 silver in training if
-you gather the mats; 262 262 gold if you buy them from the list above. Buy the gold 265 265 gold · $115.63
-Enter your gold above for your gap ; delivered by Auction House or manual farm. WoW Forever gold Skip
-the AH Mats kit 1– 300 · $465.33 Every reagent for 1– 300 , handed over in game. WoW Forever profession
-kits Done for you 1 – 300 · $227.82 A Timesaver player levels Tailoring on your character. WoW Forever
-profession leveling Most profitable Tailoring crafts right now Live auction house profit for every Tailoring
-recipe you know, a shopping list for each, and the patterns worth hunting. All crafting professions side
-by side are on the WoW Forever craft profit finder . Region US EU Faction Alliance Horde My skill Import
+WoW Forever Tailoring Leveling Guide 1-300: 461g | Timesaver Your skill Target Gold in your bags Region
+US EU Realm type PvP PvE RP PVP RP PVE Faction Alliance Horde Optimize for Cheapest Most profitable Include
+vendor, drop and quest recipes Off: trainer recipes only, the same for both factions. On: also patterns
+from Alliance vendors and quests, and drop patterns listed on the auction house. Route 1–300 Crafts 418
+Reagents 429 429 gold Training 31 69 31 gold 69 silver Total 461 461 gold Selling the crafts 382 382
+gold Net after selling − 79 64 minus 79 gold 64 silver Median prices on the US Alliance auction house
+, all WoW Forever realms, scanned Dec 11, 2026, 10:29 PM UTC . Training = recipe training, patterns and
+profession ranks (Apprentice, Journeyman, Expert, Artisan) . Selling = the auction house median of each
+crafted item minus the 5% auction house cut; crafts with fewer than 10 listed sell for nothing. Cheapest
+picks the recipe with the lowest cost per skill point. Tailoring leveling route 1 – 300 Tailoring route
+on the US Alliance auction house : skill range, recipe, crafts, reagents and cost Skill Craft Reagents
+Cost Apprentice · train at 1 , up to 75 · 10 10 copper 1 – 43 × 55 Bolt of Linen Cloth Trainer × 110
+Linen Cloth ≈ 37 40 37 silver 40 copper sells for 95 70 95 silver 70 copper 43 – 77 × 58 Linen Belt Trainer
+· 50 50 copper × 58 Bolt of Linen Cloth × 58 Coarse Thread Vendor ≈ 1 13 1 gold 13 silver sells for 11
+60 11 silver 60 copper Journeyman · train at 50 , up to 150 · 5 5 silver 77 – 100 × 32 Woolen Cape Trainer
+· 2 50 2 silver 50 copper × 32 Bolt of Woolen Cloth × 32 Fine Thread Vendor ≈ 2 14 2 gold 14 silver sells
+for 1 13 1 gold 13 silver 100 – 116 × 19 Bolt of Silk Cloth Trainer · 5 5 silver × 76 Silk Cloth ≈ 1
+76 1 gold 76 silver sells for 1 79 1 gold 79 silver 116 – 124 × 9 Bright Yellow Shirt Vendor · Danielle
+Zipstitch, Duskwood · 8 8 silver × 9 Bolt of Silk Cloth × 9 Yellow Dye Vendor × 9 Fine Thread Vendor
+≈ 1 51 1 gold 51 silver sells for 83 79 83 silver 79 copper 124 – 135 × 13 Azure Silk Hood Trainer ·
+6 6 silver × 26 Bolt of Silk Cloth × 26 Blue Dye Vendor × 13 Fine Thread Vendor ≈ 2 90 2 gold 90 silver
+sells for 2 6 2 gold 6 silver 135 – 147 × 13 Formal White Shirt Trainer · 4 50 4 silver 50 copper × 39
+Bolt of Silk Cloth × 26 Bleach Vendor × 13 Fine Thread Vendor ≈ 4 12 4 gold 12 silver sells for 67 86
+67 silver 86 copper 147 – 174 × 32 Azure Silk Cloak Vendor · Brienna Starglow, Feralas · 15 15 silver
+× 96 Bolt of Silk Cloth × 64 Blue Dye Vendor × 64 Fine Thread Vendor ≈ 10 66 10 gold 66 silver sells
+for 7 18 7 gold 18 silver Expert · train at 125 , up to 225 · 50 50 silver 174 – 192 × 24 Crimson Silk
+Pantaloons Trainer · 30 30 silver × 96 Bolt of Silk Cloth × 48 Red Dye Vendor × 48 Silken Thread ≈ 12
+37 12 gold 37 silver sells for 5 53 5 gold 53 silver 192 – 197 × 8 Black Mageweave Vest Trainer · 36
+36 silver × 16 Bolt of Mageweave × 24 Silken Thread ≈ 6 62 6 gold 62 silver sells for 5 69 5 gold 69
+silver 197 – 205 × 10 Black Mageweave Gloves Trainer · 50 50 silver × 20 Bolt of Mageweave × 20 Heavy
+Silken Thread Vendor ≈ 10 89 10 gold 89 silver sells for 4 35 4 gold 35 silver 205 – 215 × 17 Bolt of
+Runecloth Trainer · 1 1 gold × 85 Runecloth ≈ 5 46 5 gold 46 silver sells for 4 68 4 gold 68 silver 215
+– 238 × 27 Runecloth Belt Trainer · 1 1 gold × 81 Bolt of Runecloth × 27 Rune Thread ≈ 36 28 36 gold
+28 silver sells for 28 46 28 gold 46 silver Artisan · train at 200 , up to 300 · 5 5 gold 238 – 245 ×
+8 Brightcloth Gloves Pattern on the AH · 44 10 44 silver 10 copper × 32 Bolt of Runecloth × 16 Gold Bar
+× 8 Rune Thread ≈ 15 60 15 gold 60 silver sells for 8 51 8 gold 51 silver 245 – 259 × 19 Brightcloth
+Cloak Pattern on the AH · 1 89 1 gold 89 silver × 76 Bolt of Runecloth × 38 Gold Bar × 19 Rune Thread
+≈ 37 91 37 gold 91 silver sells for 21 11 21 gold 11 silver 259 – 286 × 41 Runecloth Cuffs New in Forever
+Vendor · Pexmit, Mount Hyjal · 10 10 gold × 205 Bolt of Runecloth × 41 Ironweb Spider Silk × 41 Rune
+Thread ≈ 121 121 gold sells for 73 91 73 gold 91 silver 286 – 295 × 19 Runecloth Shoulders Pattern on
+the AH · 2 74 2 gold 74 silver × 133 Bolt of Runecloth × 38 Ironweb Spider Silk × 76 Rugged Leather ×
+19 Rune Thread ≈ 91 11 91 gold 11 silver sells for 53 6 53 gold 6 silver 295 – 298 × 4 Venomspew Footpads
+New in Forever Vendor · Mishta, Silithus · 7 50 7 gold 50 silver × 20 Bolt of Runecloth × 4 Small Brilliant
+Shard × 12 Essence of Air × 24 Rune Thread ≈ 47 69 47 gold 69 silver sells for 133 133 gold 298 – 300
+× 10 Runecloth Shoulders × 70 Bolt of Runecloth × 20 Ironweb Spider Silk × 40 Rugged Leather × 10 Rune
+Thread ≈ 46 51 46 gold 51 silver sells for 27 93 27 gold 93 silver Shopping list 1 – 300 Every reagent
+for the Tailoring route, with quantity and price Reagent Qty Each Subtotal Where Bolt of Runecloth 29
+29 silver each · Auction house 617 29 29 silver 179 179 gold Auction house Ironweb Spider Silk 79 70
+79 silver 70 copper each · Auction house 99 79 70 79 silver 70 copper 78 90 78 gold 90 silver Auction
+house Rune Thread 43 67 43 silver 67 copper each · Auction house 148 43 67 43 silver 67 copper 64 63
+64 gold 63 silver Auction house Bolt of Silk Cloth 9 95 9 silver 95 copper each · Auction house 266 9
+95 9 silver 95 copper 26 46 26 gold 46 silver Auction house Essence of Air 1 55 1 gold 55 silver each
+· Auction house 12 1 55 1 gold 55 silver 18 60 18 gold 60 silver Auction house Rugged Leather 14 77 14
+silver 77 copper each · Auction house 116 14 77 14 silver 77 copper 17 13 17 gold 13 silver Auction house
+Bolt of Mageweave 32 32 silver each · Auction house 36 32 32 silver 11 52 11 gold 52 silver Auction house
+Gold Bar 14 96 14 silver 96 copper each · Auction house 54 14 96 14 silver 96 copper 8 7 8 gold 7 silver
+Auction house Small Brilliant Shard 1 32 1 gold 32 silver each · Auction house 4 1 32 1 gold 32 silver
+5 31 5 gold 31 silver Auction house Runecloth 5 25 5 silver 25 copper each · Auction house 85 5 25 5
+silver 25 copper 4 46 4 gold 46 silver Auction house Heavy Silken Thread 20 20 silver each · Vendor 20
+20 20 silver 4 4 gold Vendor Silken Thread 4 75 4 silver 75 copper each · Auction house 72 4 75 4 silver
+75 copper 3 42 3 gold 42 silver Auction house Bolt of Woolen Cloth 5 64 5 silver 64 copper each · Auction
+house 32 5 64 5 silver 64 copper 1 80 1 gold 80 silver Auction house Silk Cloth 2 25 2 silver 25 copper
+each · Auction house 76 2 25 2 silver 25 copper 1 71 1 gold 71 silver Auction house Fine Thread 1 1 silver
+each · Vendor 131 1 1 silver 1 31 1 gold 31 silver Vendor Bolt of Linen Cloth 1 84 1 silver 84 copper
+each · Auction house 58 1 84 1 silver 84 copper 1 6 1 gold 6 silver Auction house Blue Dye 50 50 copper
+each · Vendor 90 50 50 copper 45 45 silver Vendor Yellow Dye 5 5 silver each · Vendor 9 5 5 silver 45
+45 silver Vendor Linen Cloth 34 34 copper each · Auction house 110 34 34 copper 37 40 37 silver 40 copper
+Auction house Red Dye 50 50 copper each · Vendor 48 50 50 copper 24 24 silver Vendor Bleach 25 25 copper
+each · Vendor 26 25 25 copper 6 50 6 silver 50 copper Vendor Coarse Thread 10 10 copper each · Vendor
+58 10 10 copper 5 80 5 silver 80 copper Vendor Reagents 429 429 gold Recipe training and patterns 26
+14 26 gold 14 silver Profession ranks (Apprentice, Journeyman, Expert, Artisan) 5 55 5 gold 55 silver
+Total 461 461 gold Make gold with Tailoring Live on the US Alliance auction house ; switch region and
+faction in the calculator above. Tailoring cooldowns Crafts you can only make once per cooldown. Profit
+is the auction median of what you make, minus the 5% cut, minus the reagents; per week assumes you cast
+the moment it is ready. Characters Profession cooldowns: reagent cost, sale value and profit per cast
+and per week Cooldown Reagents Sells for Profit / cast Per week Mooncloth from 2× Felcloth · Tailoring
+· every 4 days Reagents 1 17 1 gold 17 silver Sells for 41 80 41 gold 80 silver Profit / cast + 40 62
++40 gold 62 silver Per week + 71 85 +71 gold 85 silver Craft and sell to a vendor Crafts that a vendor
+buys for more than the reagents cost on the auction house right now. No listing fee, no waiting; the
+signal flips to sell the mats as soon as the reagents get dearer than the vendor price. Nothing pays
+at the vendor right now: sell the mats. The closest crafts and the price they need: Craft and sell to
+a vendor: reagent cost at auction prices, vendor price and profit Craft Reagents Vendor pays Profit Signal
+Bolt of Silk Cloth skill 100 Reagents 9 9 silver Vendor pays 6 6 silver Profit − 3 minus 3 silver Sell
+the mats pays while Silk Cloth ≤ 1 50 1 silver 50 copper Linen Bag skill 5 Reagents 5 82 5 silver 82
+copper Vendor pays 2 2 silver Profit − 3 82 minus 3 silver 82 copper Sell the mats pays while Bolt of
+Linen Cloth ≤ 56 56 copper Bolt of Woolen Cloth skill 55 Reagents 5 19 5 silver 19 copper Vendor pays
+1 1 silver Profit − 4 19 minus 4 silver 19 copper Sell the mats pays while Wool Cloth ≤ 33 33 copper
+Blue Linen Vest skill 35 Reagents 6 12 6 silver 12 copper Vendor pays 1 61 1 silver 61 copper Profit
+− 4 51 minus 4 silver 51 copper Sell the mats pays while Bolt of Linen Cloth ≤ 33 33 copper Red Linen
+Vest skill 35 Reagents 6 12 6 silver 12 copper Vendor pays 1 60 1 silver 60 copper Profit − 4 52 minus
+4 silver 52 copper Sell the mats pays while Bolt of Linen Cloth ≤ 33 33 copper Woolen Cape skill 55 Reagents
+6 64 6 silver 64 copper Vendor pays 1 42 1 silver 42 copper Profit − 5 22 minus 5 silver 22 copper Sell
+the mats pays while Bolt of Woolen Cloth ≤ 42 42 copper Ways to Tailoring 300 Cheapest Farm it yourself
+31 69 31 gold 69 silver in training if you gather the mats; 461 461 gold if you buy them from the list
+above. Buy the gold 465 465 gold · enter your gold above for your gap . $95.44 Delivery method: Auction
+House · Guaranteed within: Standard: 2 hours Add 465 gold to cart More delivery options Skip the AH Mats
+kit 1– 300 · $465.33 Every reagent for 1– 300 , handed over in game. WoW Forever profession kits Done
+for you 1 – 300 · $227.82 A Timesaver player levels Tailoring on your character. WoW Forever profession
+leveling Most profitable Tailoring crafts right now Live auction house profit for every Tailoring recipe
+you know, a shopping list for each, and the patterns worth hunting. All crafting professions side by
+side are on the WoW Forever craft profit finder . Region US EU Faction Alliance Horde My skill Import
 character ( US ) Load known recipes From the WoW Forever armory: characters level 10+, updated after
 you log out. Without it, trainer recipes up to your skill count as known and you tick the rest. Auction
-house medians from the US Alliance scan of 2026-11-23 18:25 UTC , refreshed hourly . Sale value is the
+house medians from the US Alliance scan of 2026-12-11 22:29 UTC , refreshed hourly . Sale value is the
 median minus the 5% auction house cut; the deposit is not included. Profitable crafts you know Buy the
 reagents on the auction house (or craft the cheaper ones yourself), craft, sell. Ranked by profit weighted
 by how many are listed: with fewer than 10 on sale the price is a guess, so those rank lower and are
 marked thin. Crafts you know, ranked by profit after the auction house cut Craft Reagents Sells for Profit
-Margin Listed Shadoweave Pants Tailoring · skill 175 Reagents 1 29 1 gold 29 silver Sells for 2 55 2
-gold 55 silver Profit + 1 26 +1 gold 26 silver Margin 97% Listed 65 Shopping list Shadoweave Shoulders
-Tailoring · skill 195 Reagents 2 30 2 gold 30 silver Sells for 3 41 3 gold 41 silver Profit + 1 10 +1
-gold 10 silver Margin 48% Listed 82 Shopping list Dreamweave Circlet Tailoring · skill 205 Reagents 3
-26 3 gold 26 silver Sells for 4 17 4 gold 17 silver Profit + 90 48 +90 silver 48 copper Margin 28% Listed
-112 Shopping list Shadoweave Gloves Tailoring · skill 190 Reagents 2 42 2 gold 42 silver Sells for 3
-31 3 gold 31 silver Profit + 88 83 +88 silver 83 copper Margin 37% Listed 69 Shopping list Black Mageweave
-Boots Tailoring · skill 190 Reagents 1 40 1 gold 40 silver Sells for 1 89 1 gold 89 silver Profit + 48
-99 +48 silver 99 copper Margin 35% Listed 144 Shopping list Shadoweave Robe Tailoring · skill 180 Reagents
-1 29 1 gold 29 silver Sells for 1 75 1 gold 75 silver Profit + 46 10 +46 silver 10 copper Margin 36%
-Listed 80 Shopping list Simple Black Dress Tailoring · skill 195 Reagents 1 15 1 gold 15 silver Sells
-for 1 60 1 gold 60 silver Profit + 45 8 +45 silver 8 copper Margin 39% Listed 34 Shopping list Dreamweave
-Gloves Tailoring · skill 190 Reagents 1 68 1 gold 68 silver Sells for 1 85 1 gold 85 silver Profit +
-16 47 +16 silver 47 copper Margin 10% Listed 110 Shopping list Pearl-clasped Cloak Tailoring · skill
-70 Reagents 22 17 22 silver 17 copper Sells for 36 28 36 silver 28 copper Profit + 14 11 +14 silver 11
-copper Margin 64% Listed 289 Shopping list White Linen Robe Tailoring · skill 25 Reagents 2 15 2 silver
-15 copper Sells for 9 54 9 silver 54 copper Profit + 7 39 +7 silver 39 copper Margin 344% Listed 87 Shopping
-list Red Mageweave Bag Tailoring · skill 195 Reagents 1 82 1 gold 82 silver Sells for 1 87 1 gold 87
-silver Profit + 5 43 +5 silver 43 copper Margin 3% Listed 373 Shopping list Black Mageweave Headband
-Tailoring · skill 190 Reagents 1 23 1 gold 23 silver Sells for 1 26 1 gold 26 silver Profit + 2 92 +2
-silver 92 copper Margin 2% Listed 124 Shopping list Heavy Linen Gloves Tailoring · skill 25 Reagents
-1 30 1 silver 30 copper Sells for 2 93 2 silver 93 copper Profit + 1 63 +1 silver 63 copper Margin 125%
-Listed 397 Shopping list Reinforced Linen Cape Tailoring · skill 35 Reagents 1 50 1 silver 50 copper
-Sells for 2 65 2 silver 65 copper Profit + 1 15 +1 silver 15 copper Margin 77% Listed 458 Shopping list
-Blue Linen Shirt Tailoring · skill 25 Reagents 1 80 1 silver 80 copper Sells for 2 84 2 silver 84 copper
-Profit + 1 4 +1 silver 4 copper Margin 58% Listed 66 Shopping list Brown Linen Robe Tailoring · skill
-25 Reagents 1 90 1 silver 90 copper Sells for 2 93 2 silver 93 copper Profit + 1 3 +1 silver 3 copper
-Margin 54% Listed 136 Shopping list Simple Linen Boots Tailoring · skill 20 Reagents 2 30 2 silver 30
-copper Sells for 3 31 3 silver 31 copper Profit + 1 1 +1 silver 1 copper Margin 44% Listed 34 Shopping
-list Green Linen Bracers Tailoring · skill 35 Reagents 3 3 silver Sells for 4 1 4 silver 1 copper Profit
-+ 1 1 +1 silver 1 copper Margin 34% Listed 201 Shopping list White Swashbuckler&#x27;s Shirt Tailoring
-· skill 125 Reagents 32 47 32 silver 47 copper Sells for 33 25 33 silver 25 copper Profit + 78 +78 copper
-Margin 2% Listed 216 Shopping list White Linen Shirt Tailoring · skill 1 Reagents 95 95 copper Sells
-for 1 41 1 silver 41 copper Profit + 46 +46 copper Margin 48% Listed 78 Shopping list Show all 82 Recipes
-to hunt Profitable recipes you don&#x27;t know yet, within your skill. Difficulty is the easiest way
-to get it: 1 trainer, vendor or auction house, 2 limited vendor or quest, 3 reputation, a container or
-a common drop, 4 a raid or a rare drop, 5 a world drop. Pays back counts the crafts that cover the cheapest
-price for the pattern. Recipes from My faction Both factions Mooncloth Tailoring · skill 230 Easy · 1
-/5 Pattern: Mooncloth · Vendor: Qia (Winterspring) 2 2 gold Pattern: Mooncloth on Wowhead Profit / craft
-+ 47 29 +47 gold 29 silver Pattern 2 2 gold Pays back 1 craft I have this recipe Mooncloth Shoulders
-Tailoring · skill 275 Easy · 1 /5 On the auction house now: 23 98 23 gold 98 silver Pattern: Mooncloth
-Shoulders · Drop: Huntsman Radley (Western Plaguelands) 0.06%; Necromancer (Eastern Plaguelands) 0.06%
-+1 more Pattern: Mooncloth Shoulders on Wowhead Profit / craft + 76 7 +76 gold 7 silver 2 listed Pattern
-23 98 23 gold 98 silver Pays back 1 craft I have this recipe Mooncloth Leggings Tailoring · skill 245
-Easy · 1 /5 On the auction house now: 2 75 2 gold 75 silver Pattern: Mooncloth Leggings · Drop: Black
-Wyrmkin (Burning Steppes) 0.02%; Blackrock Slayer (Burning Steppes) 0.02% +1 more Pattern: Mooncloth
-Leggings on Wowhead Profit / craft + 127 +127 gold 1 listed Pattern 2 75 2 gold 75 silver Pays back 1
-craft I have this recipe Belt of the Archmage Tailoring · skill 295 Easy · 1 /5 On the auction house
-now: 251 251 gold Pattern: Belt of the Archmage · Drop: Gordok Reaver (Dire Maul) 0.02%; Gordok Warlock
-(Dire Maul) 0.02% Pattern: Belt of the Archmage on Wowhead Profit / craft + 112 +112 gold 1 listed Pattern
-251 251 gold Pays back 3 crafts I have this recipe Mantle of the Timbermaw Tailoring · skill 290 Easy
-· 1 /5 Pattern: Mantle of the Timbermaw · Vendor: Meilosh (Felwood) 4 4 gold Pattern: Mantle of the Timbermaw
-on Wowhead Profit / craft + 55 22 +55 gold 22 silver 2 listed Pattern 4 4 gold Pays back 1 craft I have
-this recipe Mooncloth Reagent Bag Tailoring · skill 255 Easy · 1 /5 Pattern: Mooncloth Reagent Bag ·
-Vendor: Dala Fairmaw (Mount Hyjal) Pattern: Mooncloth Reagent Bag on Wowhead Profit / craft + 10 19 +10
-gold 19 silver Pattern — Pays back — I have this recipe Wisdom of the Timbermaw Tailoring · skill 255
-Easy · 1 /5 Pattern: Wisdom of the Timbermaw · Vendor: Meilosh (Felwood) 2 20 2 gold 20 silver Pattern:
-Wisdom of the Timbermaw on Wowhead Profit / craft + 6 14 +6 gold 14 silver Pattern 2 20 2 gold 20 silver
-Pays back 1 craft I have this recipe Gloves of Spell Mastery Tailoring · skill 295 Easy · 1 /5 On the
-auction house now: 50 50 gold Pattern: Gloves of Spell Mastery · Drop: Tomb Horror (Naxxramas) 0.25%;
-Blackhand Assassin (Blackrock Spire) 0.02% +5 more Pattern: Gloves of Spell Mastery on Wowhead Profit
-/ craft + 29 83 +29 gold 83 silver 2 listed Pattern 50 50 gold Pays back 2 crafts I have this recipe
-Robe of Winter Night Tailoring · skill 245 Hard · 4 /5 Pattern: Robe of Winter Night · Drop: Cobalt Mageweaver
-(Winterspring) 3% Pattern: Robe of Winter Night on Wowhead Profit / craft + 11 8 +11 gold 8 silver Pattern
-— Pays back — I have this recipe Azure Stormsewn Cowl Tailoring · skill 175 Easy · 1 /5 Pattern: Azure
-Stormsewn Cowl · Vendor: Archmage Alvareaux (Alterac Mountains, Alliance) 10 10 gold Pattern: Azure Stormsewn
-Cowl on Wowhead Profit / craft + 2 71 +2 gold 71 silver Pattern 10 10 gold Pays back 4 crafts I have
-this recipe Earthen Leggings Tailoring · skill 140 Easy · 1 /5 On the auction house now: 1 34 1 gold
-34 silver Pattern: Earthen Leggings · Drop: Gravelsnout Surveyor (Thousand Needles) Pattern: Earthen
-Leggings on Wowhead Profit / craft + 2 42 +2 gold 42 silver Pattern 1 34 1 gold 34 silver Pays back 1
-craft I have this recipe Mooncloth Bag Tailoring · skill 255 Easy · 1 /5 On the auction house now: 9
-50 9 gold 50 silver Pattern: Mooncloth Bag · Drop: Hive&#x27;Regal Burrower (Silithus) 0.7%; General
-Colbatann (Winterspring) 0.22% +1 more Pattern: Mooncloth Bag on Wowhead Profit / craft + 2 34 +2 gold
-34 silver Pattern 9 50 9 gold 50 silver Pays back 5 crafts I have this recipe Cloak of Fire Tailoring
-· skill 235 Medium · 3 /5 Pattern: Cloak of Fire · Drop: Overmaster Pyron (Searing Gorge) 25% Pattern:
-Cloak of Fire on Wowhead Profit / craft + 12 29 +12 gold 29 silver 5 listed Pattern — Pays back — I have
-this recipe Azure Stormsewn Epaulets Tailoring · skill 175 Easy · 1 /5 Pattern: Azure Stormsewn Epaulets
-· Vendor: Archmage Alvareaux (Alterac Mountains, Alliance) 10 10 gold Pattern: Azure Stormsewn Epaulets
-on Wowhead Profit / craft + 2 3 +2 gold 3 silver Pattern 10 10 gold Pays back 5 crafts I have this recipe
-Inferno Gloves Tailoring · skill 280 Very hard · 5 /5 Pattern: Inferno Gloves · Drop: Gordok Reaver (Dire
-Maul) 0.02%; Gordok Warlock (Dire Maul) 0.02% Pattern: Inferno Gloves on Wowhead Profit / craft + 10
-14 +10 gold 14 silver Pattern — Pays back — I have this recipe Stormcloth Pants Tailoring · skill 185
-Easy · 1 /5 On the auction house now: 8 21 8 gold 21 silver Pattern: Stormcloth Pants · source not listed
-yet Pattern: Stormcloth Pants on Wowhead Profit / craft + 1 83 +1 gold 83 silver Pattern 8 21 8 gold
-21 silver Pays back 5 crafts I have this recipe Gilded Handwraps Tailoring · skill 165 Easy · 1 /5 On
-the auction house now: 6 77 6 gold 77 silver Pattern: Gilded Handwraps · Drop: Saltscale Oracle (Stranglethorn
-Vale) Pattern: Gilded Handwraps on Wowhead Profit / craft + 1 31 +1 gold 31 silver Pattern 6 77 6 gold
-77 silver Pays back 6 crafts I have this recipe Tuxedo Shirt Tailoring · skill 200 Easy · 1 /5 On the
-auction house now: 66 80 66 silver 80 copper Pattern: Tuxedo Shirt · Vendor: Outfitter Eric (Dun Morogh,
-Alliance) 45 45 silver , limited ; Millie Gregorian (Tirisfal Glades, Horde) 45 45 silver , limited Pattern:
-Tuxedo Shirt on Wowhead Profit / craft + 1 31 +1 gold 31 silver Pattern 45 45 silver Pays back 1 craft
-I have this recipe Loom Tailoring · skill 300 Easy · 1 /5 On the auction house now: 101 101 gold Blueprint:
-Loom · source not listed yet Blueprint: Loom on Wowhead Profit / craft + 1 27 +1 gold 27 silver Pattern
-101 101 gold Pays back 80 crafts I have this recipe Ghostweave Vest Tailoring · skill 225 Easy · 1 /5
-On the auction house now: 19 99 19 gold 99 silver Pattern: Ghostweave Vest · Drop: Unseen Servant (Eastern
-Plaguelands) 1.96% Pattern: Ghostweave Vest on Wowhead Profit / craft + 1 26 +1 gold 26 silver Pattern
-19 99 19 gold 99 silver Pays back 16 crafts I have this recipe Show all 68 All Tailoring recipes (414)
-Every Tailoring recipe in WoW Forever with its skill colours (orange, yellow, green, grey), reagents
-and where to learn it. Trainer fees are what the trainer charges; vendor prices are the pattern price.
-Apprentice · learn at 1–49 29 recipes Bolt of Linen Cloth 1 25 37 50 2× Linen Cloth Trainer Brown Linen
-Shirt 1 35 47 60 1× Bolt of Linen Cloth, 1× Coarse Thread Trainer Linen Cloak 1 35 47 60 1× Bolt of Linen
-Cloth, 1× Coarse Thread Trainer White Linen Shirt 1 35 47 60 1× Bolt of Linen Cloth, 1× Coarse Thread,
-1× Bleach Trainer · 25 25 copper Simple Linen Pants 1 40 50 60 1× Bolt of Linen Cloth, 1× Coarse Thread
-Trainer Linen Reagent Bag New 5 30 47 65 6× Bolt of Linen Cloth, 6× Coarse Thread Pattern: Linen Reagent
-Bag · Vendor: Dani&#x27;ill (Darnassus, Alliance) 1 50 1 silver 50 copper ; Borya (Orgrimmar, Horde)
-1 50 1 silver 50 copper +29 more Linen Bag 5 30 47 65 3× Bolt of Linen Cloth, 3× Coarse Thread Trainer
-· 1 1 silver Brown Linen Vest 10 45 57 70 1× Bolt of Linen Cloth, 1× Coarse Thread Trainer · 50 50 copper
-Linen Belt 10 50 67 85 1× Bolt of Linen Cloth, 1× Coarse Thread Trainer · 50 50 copper Faction Banner
-New 20 20 22 25 1× Bolt of Linen Cloth, 1× Coarse Thread Trainer · 1 5 1 silver 5 copper Faction Banner
-New 20 20 22 25 1× Bolt of Linen Cloth, 1× Coarse Thread Trainer · 1 5 1 silver 5 copper Simple Linen
-Boots 20 50 67 85 2× Bolt of Linen Cloth, 1× Light Leather, 1× Coarse Thread Trainer · 50 50 copper Red
-Linen Robe 25 50 67 85 3× Bolt of Linen Cloth, 2× Coarse Thread, 2× Red Dye Pattern: Red Linen Robe ·
-World drop, mobs level 5–25 Blue Linen Shirt 25 50 67 85 2× Bolt of Linen Cloth, 1× Coarse Thread, 1×
-Blue Dye Trainer · 50 50 copper Brown Linen Pants 25 50 67 85 2× Bolt of Linen Cloth, 1× Coarse Thread
-Trainer · 50 50 copper Brown Linen Robe 25 50 67 85 3× Bolt of Linen Cloth, 1× Coarse Thread Trainer
-· 50 50 copper Heavy Linen Gloves 25 50 67 85 2× Bolt of Linen Cloth, 1× Coarse Thread Trainer · 1 1
-silver Red Linen Shirt 25 50 67 85 2× Bolt of Linen Cloth, 1× Coarse Thread, 1× Red Dye Trainer · 50
-50 copper Simple Dress 25 50 67 85 2× Bolt of Linen Cloth, 1× Coarse Thread, 1× Blue Dye, 1× Bleach Trainer
-· 50 50 copper White Linen Robe 25 50 67 85 3× Bolt of Linen Cloth, 1× Coarse Thread, 1× Bleach Trainer
-· 50 50 copper Blue Linen Vest 35 60 77 95 3× Bolt of Linen Cloth, 1× Coarse Thread, 1× Blue Dye Pattern:
-Blue Linen Vest · Vendor: Valdaron (Darkshore, Alliance) 2 2 silver , limited ; Borya (Orgrimmar, Horde)
-2 2 silver , limited +2 more Red Linen Vest 35 60 77 95 3× Bolt of Linen Cloth, 1× Coarse Thread, 1×
-Red Dye Pattern: Red Linen Vest · World drop, mobs level 5–25 Green Linen Bracers 35 60 77 95 3× Bolt
-of Linen Cloth, 2× Coarse Thread, 1× Green Dye Trainer · 2 2 silver Reinforced Linen Cape 35 60 77 95
-2× Bolt of Linen Cloth, 3× Coarse Thread Trainer · 2 2 silver Barbaric Linen Vest 40 65 82 100 4× Bolt
-of Linen Cloth, 1× Light Leather, 1× Fine Thread Trainer · 3 3 silver Green Linen Shirt 40 65 82 100
-3× Bolt of Linen Cloth, 1× Fine Thread, 1× Green Dye Trainer · 2 2 silver Linen Boots 40 65 82 100 3×
-Bolt of Linen Cloth, 1× Coarse Thread, 1× Light Leather Trainer · 2 2 silver Blue Linen Robe 45 70 87
-105 4× Bolt of Linen Cloth, 2× Coarse Thread, 2× Blue Dye Pattern: Blue Linen Robe · Vendor: Elynna (Darnassus,
-Alliance) 3 3 silver , limited ; Andrew Hilbert (Silverpine Forest, Horde) 3 3 silver , limited +3 more
-Handstitched Linen Britches 45 70 87 105 4× Bolt of Linen Cloth, 2× Fine Thread Trainer · 3 3 silver
-Journeyman · learn at 50–124 98 recipes Novice Arcanist&#x27;s Sash New 50 55 55 55 8× Bolt of Linen
-Cloth, 2× Fine Thread, 2× Minor Mana Potion Pattern: Novice Arcanist&#x27;s Sash · source not listed
-yet Novice Ardent&#x27;s Sash New 50 55 55 55 12× Bolt of Linen Cloth, 2× Fine Thread, 2× Minor Healing
-Potion Pattern: Novice Ardent&#x27;s Sash · source not listed yet Azure Stormsewn Cord New 50 55 57 60
-3× Bolt of Linen Cloth, 3× Coarse Thread Pattern: Azure Stormsewn Cord · Vendor: Vayn Moongaze (Zephras
-Isle) 9 50 9 silver 50 copper Azure Stormsewn Cuffs New 50 55 57 60 3× Bolt of Linen Cloth, 3× Coarse
-Thread Pattern: Azure Stormsewn Cuffs · Vendor: Vayn Moongaze (Zephras Isle) 9 50 9 silver 50 copper
-Cloudy Stormsewn Cord New 50 55 57 60 3× Bolt of Linen Cloth, 3× Coarse Thread Pattern: Cloudy Stormsewn
-Cord · Vendor: Vayn Moongaze (Zephras Isle) 9 50 9 silver 50 copper Cloudy Stormsewn Cuffs New 50 55
-57 60 3× Bolt of Linen Cloth, 3× Coarse Thread Pattern: Cloudy Stormsewn Cuffs · Vendor: Vayn Moongaze
-(Zephras Isle) 9 50 9 silver 50 copper Red Linen Bag 50 75 92 110 4× Bolt of Linen Cloth, 1× Fine Thread,
-1× Red Dye Pattern: Red Linen Bag · Vendor: Valdaron (Darkshore, Alliance) 2 2 silver , limited ; Mahu
-(Thunder Bluff, Horde) 2 2 silver , limited +2 more · Drop: Defias Looter (Westfall) 1.94%; Pyrewood
-Tailor (Silverpine Forest) 1.1% Simple Kilt 50 75 92 110 4× Bolt of Linen Cloth, 1× Fine Thread Trainer
-· 3 3 silver Woolen Bag 50 75 92 110 3× Bolt of Woolen Cloth, 1× Fine Thread Trainer · 2 2 silver Azure
-Stormsewn Handwraps New 55 60 62 65 4× Bolt of Linen Cloth, 4× Coarse Thread Pattern: Azure Stormsewn
-Handwraps · Vendor: Vayn Moongaze (Zephras Isle) 11 11 silver Azure Stormsewn Shoes New 55 60 62 65 4×
-Bolt of Linen Cloth, 3× Coarse Thread Pattern: Azure Stormsewn Shoes · Vendor: Vayn Moongaze (Zephras
-Isle) 11 11 silver Cloudy Stormsewn Handwraps New 55 60 62 65 4× Bolt of Linen Cloth, 4× Coarse Thread
-Pattern: Cloudy Stormsewn Handwraps · Vendor: Vayn Moongaze (Zephras Isle) 11 11 silver Cloudy Stormsewn
-Shoes New 55 60 62 65 4× Bolt of Linen Cloth, 3× Coarse Thread Pattern: Cloudy Stormsewn Shoes · Vendor:
-Vayn Moongaze (Zephras Isle) 11 11 silver Bolt of Woolen Cloth 55 70 77 85 3× Wool Cloth Trainer · 1
-1 silver Soft-soled Linen Boots 55 80 97 115 5× Bolt of Linen Cloth, 2× Light Leather, 1× Fine Thread
-Trainer · 3 3 silver Woolen Cape 55 80 97 115 1× Bolt of Woolen Cloth, 1× Fine Thread Trainer · 2 50
-2 silver 50 copper Azure Stormsewn Leggings New 60 65 67 70 5× Bolt of Linen Cloth, 2× Coarse Thread
-Pattern: Azure Stormsewn Leggings · Vendor: Vayn Moongaze (Zephras Isle) 13 15 13 silver 15 copper Azure
-Stormsewn Vest New 60 65 67 70 5× Bolt of Linen Cloth, 2× Coarse Thread Pattern: Azure Stormsewn Vest
-· Vendor: Vayn Moongaze (Zephras Isle) 13 15 13 silver 15 copper Cloudy Stormsewn Leggings New 60 65
-67 70 5× Bolt of Linen Cloth, 2× Coarse Thread Pattern: Cloudy Stormsewn Leggings · Vendor: Vayn Moongaze
-(Zephras Isle) 13 15 13 silver 15 copper Cloudy Stormsewn Vest New 60 65 67 70 5× Bolt of Linen Cloth,
-2× Coarse Thread Pattern: Cloudy Stormsewn Vest · Vendor: Vayn Moongaze (Zephras Isle) 13 15 13 silver
-15 copper Flame Boots New 60 85 102 120 8× Bolt of Woolen Cloth, 2× Fine Thread, 2× Cerulean Dye, 1×
-Fire Oil Pattern: Flame Boots · 30 Merchant&#x27;s Favor · Vendor: Mivin Shadowweave (Redridge Mountains,
-Alliance) ; Jim&#x27;bek (The Barrens, Horde) Pearly Boots New 60 85 102 120 8× Bolt of Woolen Cloth,
-2× Fine Thread, 2× Cerulean Dye, 1× Small Lustrous Pearl Pattern: Pearly Boots · 30 Merchant&#x27;s Favor
-· Vendor: Mivin Shadowweave (Redridge Mountains, Alliance) ; Jim&#x27;bek (The Barrens, Horde) Pristine
-Boots New 60 85 102 120 8× Bolt of Woolen Cloth, 2× Fine Thread, 2× Cerulean Dye, 1× Pristine Leather
-Pattern: Pristine Boots · 30 Merchant&#x27;s Favor · Vendor: Mivin Shadowweave (Redridge Mountains, Alliance)
-; Jim&#x27;bek (The Barrens, Horde) Shadow Boots New 60 85 102 120 8× Bolt of Woolen Cloth, 2× Fine Thread,
-2× Cerulean Dye, 1× Shadowgem Pattern: Shadow Boots · 30 Merchant&#x27;s Favor · Vendor: Mivin Shadowweave
-(Redridge Mountains, Alliance) ; Jim&#x27;bek (The Barrens, Horde) Shining Boots New 60 85 102 120 8×
-Bolt of Woolen Cloth, 2× Fine Thread, 2× Cerulean Dye, 1× Pyrite Pattern: Shining Boots · 30 Merchant&#x27;s
-Favor · Vendor: Mivin Shadowweave (Redridge Mountains, Alliance) ; Jim&#x27;bek (The Barrens, Horde)
-Silky Boots New 60 85 102 120 8× Bolt of Woolen Cloth, 2× Fine Thread, 2× Cerulean Dye, 1× Spider&#x27;s
-Silk Pattern: Silky Boots · 30 Merchant&#x27;s Favor · Vendor: Mivin Shadowweave (Redridge Mountains,
-Alliance) ; Jim&#x27;bek (The Barrens, Horde) Green Woolen Vest 60 85 102 120 2× Bolt of Woolen Cloth,
-2× Fine Thread, 1× Green Dye Trainer · 3 3 silver Heavy Woolen Gloves 60 85 102 120 3× Bolt of Woolen
-Cloth, 1× Fine Thread Trainer · 4 4 silver Woolen Reagent Bag New 70 75 92 110 3× Bolt of Woolen Cloth,
-1× Fine Thread, 1× Cerulean Dye Pattern: Woolen Reagent Bag · Vendor: Dani&#x27;ill (Darnassus, Alliance)
-2 50 2 silver 50 copper ; Borya (Orgrimmar, Horde) 2 50 2 silver 50 copper +29 more Colorful Kilt 70
-95 112 130 5× Bolt of Woolen Cloth, 3× Red Dye, 1× Fine Thread Pattern: Colorful Kilt · Drop: Azzere
-the Skyblade (The Barrens) 0.16%; Klaven Mortwake (Westfall) 0.14% +1 more Pearl-clasped Cloak 70 95
-112 130 3× Bolt of Woolen Cloth, 2× Fine Thread, 1× Small Lustrous Pearl Trainer · 4 4 silver Woolen
-Boots 70 95 112 130 4× Bolt of Woolen Cloth, 2× Fine Thread, 2× Light Leather Trainer · 3 3 silver Filigreed
-Flame Gown New 75 80 80 80 8× Bolt of Woolen Cloth, 4× Fine Thread, 2× Cerulean Dye, 2× Fire Oil Pattern:
-Filigreed Flame Gown · Drop: Fel Steed (Shadowfang Keep) 0.04%; Rhahk&#x27;Zor (The Deadmines) 0.03%
-+4 more Filigreed Pearly Gown New 75 80 80 80 8× Bolt of Woolen Cloth, 4× Fine Thread, 2× Cerulean Dye,
-2× Small Lustrous Pearl Pattern: Filigreed Pearly Gown · Drop: Fel Steed (Shadowfang Keep) 0.06%; Bazzalan
-(Ragefire Chasm) 0.02% +1 more Filigreed Pristine Gown New 75 80 80 80 8× Bolt of Woolen Cloth, 4× Fine
-Thread, 2× Cerulean Dye, 2× Pristine Leather Pattern: Filigreed Pristine Gown · Drop: Fel Steed (Shadowfang
-Keep) 0.02%; Sneed (The Deadmines) 0.02% Filigreed Shadow Gown New 75 80 80 80 8× Bolt of Woolen Cloth,
-4× Fine Thread, 2× Cerulean Dye, 2× Shadowgem Pattern: Filigreed Shadow Gown · Drop: Fel Steed (Shadowfang
-Keep) 0.05%; Bazzalan (Ragefire Chasm) 0.04% +2 more Filigreed Shining Gown New 75 80 80 80 8× Bolt of
-Woolen Cloth, 4× Fine Thread, 2× Cerulean Dye, 2× Pyrite Pattern: Filigreed Shining Gown · Drop: Bazzalan
-(Ragefire Chasm) 0.02%; Fel Steed (Shadowfang Keep) 0.01% +2 more Filigreed Silky Gown New 75 80 80 80
-8× Bolt of Woolen Cloth, 4× Fine Thread, 2× Cerulean Dye, 2× Spider&#x27;s Silk Pattern: Filigreed Silky
-Gown · Drop: Fel Steed (Shadowfang Keep) 0.02%; Gilnid (The Deadmines) 0.01% +3 more Red Woolen Boots
-75 80 97 115 4× Bolt of Woolen Cloth, 2× Light Leather, 1× Fine Thread, 2× Red Dye Pattern: Red Woolen
-Boots · Drop: Rocklance (The Barrens) 0.32%; Brawler (Loch Modan) 0.24% +1 more Green Woolen Robe 75
-90 107 125 3× Bolt of Woolen Cloth, 2× Fine Thread, 1× Green Dye Source not listed yet Blue Overalls
-75 100 117 135 4× Bolt of Woolen Cloth, 2× Fine Thread, 2× Blue Dye Pattern: Blue Overalls · Vendor:
-Alexandra Bolero (Stormwind City, Alliance) 4 4 silver , limited ; Borya (Orgrimmar, Horde) 4 4 silver
-, limited +2 more Flame Gloves New 75 100 117 135 6× Bolt of Woolen Cloth, 4× Fine Thread, 3× Cerulean
-Dye, 2× Fire Oil Pattern: Flame Gloves · 30 Merchant&#x27;s Favor · Vendor: Mivin Shadowweave (Redridge
-Mountains, Alliance) ; Jim&#x27;bek (The Barrens, Horde) Green Woolen Bag 75 100 117 135 5× Bolt of Woolen
-Cloth, 1× Green Dye, 1× Fine Thread Pattern: Green Woolen Bag · Drop: Swinegart Spearhide (The Barrens)
-0.54%; Riverpaw Overseer (Westfall) 0.34% +1 more Pearly Gloves New 75 100 117 135 6× Bolt of Woolen
-Cloth, 4× Fine Thread, 3× Cerulean Dye, 2× Small Lustrous Pearl Pattern: Pearly Gloves · 30 Merchant&#x27;s
-Favor · Vendor: Mivin Shadowweave (Redridge Mountains, Alliance) ; Jim&#x27;bek (The Barrens, Horde)
-Pristine Gloves New 75 100 117 135 6× Bolt of Woolen Cloth, 4× Fine Thread, 3× Cerulean Dye, 2× Pristine
-Leather Pattern: Pristine Gloves · 30 Merchant&#x27;s Favor · Vendor: Mivin Shadowweave (Redridge Mountains,
-Alliance) ; Jim&#x27;bek (The Barrens, Horde) Shadow Gloves New 75 100 117 135 6× Bolt of Woolen Cloth,
-4× Fine Thread, 3× Cerulean Dye, 2× Shadowgem Pattern: Shadow Gloves · 30 Merchant&#x27;s Favor · Vendor:
-Mivin Shadowweave (Redridge Mountains, Alliance) ; Jim&#x27;bek (The Barrens, Horde) Shining Gloves New
-75 100 117 135 6× Bolt of Woolen Cloth, 4× Fine Thread, 3× Cerulean Dye, 2× Pyrite Pattern: Shining Gloves
+Margin Listed Simple Linen Boots Tailoring · skill 20 Reagents 4 76 4 silver 76 copper Sells for 1 90
+1 gold 90 silver Profit + 1 85 +1 gold 85 silver Margin 3892% Listed 45 Shopping list Shadoweave Shoulders
+Tailoring · skill 195 Reagents 2 40 2 gold 40 silver Sells for 3 47 3 gold 47 silver Profit + 1 7 +1
+gold 7 silver Margin 45% Listed 67 Shopping list Black Mageweave Boots Tailoring · skill 190 Reagents
+1 48 1 gold 48 silver Sells for 2 30 2 gold 30 silver Profit + 82 85 +82 silver 85 copper Margin 56%
+Listed 88 Shopping list Shadoweave Robe Tailoring · skill 180 Reagents 1 36 1 gold 36 silver Sells for
+1 89 1 gold 89 silver Profit + 53 94 +53 silver 94 copper Margin 40% Listed 68 Shopping list Shadoweave
+Pants Tailoring · skill 175 Reagents 1 36 1 gold 36 silver Sells for 1 80 1 gold 80 silver Profit + 44
+50 +44 silver 50 copper Margin 33% Listed 95 Shopping list Shadoweave Gloves Tailoring · skill 190 Reagents
+2 50 2 gold 50 silver Sells for 2 89 2 gold 89 silver Profit + 39 36 +39 silver 36 copper Margin 16%
+Listed 56 Shopping list Shadoweave Boots Tailoring · skill 200 Reagents 3 24 3 gold 24 silver Sells for
+3 59 3 gold 59 silver Profit + 35 9 +35 silver 9 copper Margin 11% Listed 53 Shopping list Dreamweave
+Circlet Tailoring · skill 205 Reagents 3 64 3 gold 64 silver Sells for 3 78 3 gold 78 silver Profit +
+14 71 +14 silver 71 copper Margin 4% Listed 76 Shopping list Dreamweave Vest Tailoring · skill 190 Reagents
+2 46 2 gold 46 silver Sells for 2 59 2 gold 59 silver Profit + 13 48 +13 silver 48 copper Margin 5% Listed
+49 Shopping list White Swashbuckler&#x27;s Shirt Tailoring · skill 125 Reagents 35 10 35 silver 10 copper
+Sells for 45 60 45 silver 60 copper Profit + 10 50 +10 silver 50 copper Margin 30% Listed 70 Shopping
+list Dreamweave Gloves Tailoring · skill 190 Reagents 1 80 1 gold 80 silver Sells for 1 90 1 gold 90
+silver Profit + 10 35 +10 silver 35 copper Margin 6% Listed 154 Shopping list Spidersilk Boots Tailoring
+· skill 100 Reagents 1 7 1 gold 7 silver Sells for 1 12 1 gold 12 silver Profit + 5 5 +5 silver 5 copper
+Margin 5% Listed 220 Shopping list Bolt of Runecloth Tailoring · skill 205 Reagents 26 25 26 silver 25
+copper Sells for 27 55 27 silver 55 copper Profit + 1 30 +1 silver 30 copper Margin 5% Listed 6242 Shopping
+list Bolt of Linen Cloth Tailoring · skill 1 Reagents 68 68 copper Sells for 1 74 1 silver 74 copper
+Profit + 1 6 +1 silver 6 copper Margin 156% Listed 8567 Shopping list Faction Banner Tailoring · skill
+20 Reagents 1 94 1 silver 94 copper Sells for 2 70 2 silver 70 copper Profit + 76 +76 copper Margin 39%
+Listed 435 Shopping list Bolt of Silk Cloth Tailoring · skill 100 Reagents 9 9 silver Sells for 9 45
+9 silver 45 copper Profit + 45 +45 copper Margin 5% Listed 7359 Shopping list Bolt of Woolen Cloth Tailoring
+· skill 55 Reagents 5 19 5 silver 19 copper Sells for 5 35 5 silver 35 copper Profit + 16 +16 copper
+Margin 3% Listed 4824 Shopping list Bolt of Mageweave Tailoring · skill 140 Reagents 30 25 30 silver
+25 copper Sells for 30 40 30 silver 40 copper Profit + 15 +15 copper Margin 0% Listed 3666 Shopping list
+Azure Silk Belt Tailoring · skill 140 Reagents 57 14 57 silver 14 copper Sells for 57 57 silver Profit
+− 14 minus 14 copper Margin 0% Listed 73 Shopping list Brown Linen Pants Tailoring · skill 25 Reagents
+3 78 3 silver 78 copper Sells for 3 31 3 silver 31 copper Profit − 47 minus 47 copper Margin -12% Listed
+146 Shopping list Show all 82 Recipes to hunt Profitable recipes you don&#x27;t know yet, within your
+skill. Difficulty is the easiest way to get it: 1 trainer, vendor or auction house, 2 limited vendor
+or quest, 3 reputation, a container or a common drop, 4 a raid or a rare drop, 5 a world drop. Pays back
+counts the crafts that cover the cheapest price for the pattern. Recipes from My faction Both factions
+Mantle of the Timbermaw Tailoring · skill 290 Easy · 1 /5 Pattern: Mantle of the Timbermaw · Vendor:
+Meilosh (Felwood) 4 4 gold Pattern: Mantle of the Timbermaw on Wowhead Profit / craft + 116 +116 gold
+Pattern 4 4 gold Pays back 1 craft I have this recipe Belt of the Archmage Tailoring · skill 295 Easy
+· 1 /5 On the auction house now: 220 220 gold Pattern: Belt of the Archmage · Drop: Gordok Reaver (Dire
+Maul) 0.02%; Gordok Warlock (Dire Maul) 0.02% Pattern: Belt of the Archmage on Wowhead Profit / craft
++ 78 75 +78 gold 75 silver Pattern 220 220 gold Pays back 3 crafts I have this recipe Swarmtender&#x27;s
+Footpads Tailoring · skill 295 Easy · 1 /5 Pattern: Swarmtender&#x27;s Footpads · Vendor: Mishta (Silithus)
+7 50 7 gold 50 silver Pattern: Swarmtender&#x27;s Footpads on Wowhead Profit / craft + 180 +180 gold
+3 listed Pattern 7 50 7 gold 50 silver Pays back 1 craft I have this recipe Mooncloth Tailoring · skill
+230 Easy · 1 /5 Pattern: Mooncloth · Vendor: Qia (Winterspring) 2 2 gold Pattern: Mooncloth on Wowhead
+Profit / craft + 40 62 +40 gold 62 silver Pattern 2 2 gold Pays back 1 craft I have this recipe Demonheart
+Leggings Tailoring · skill 300 Easy · 1 /5 Pattern: Demonheart Leggings · Vendor: Aisarra Nightmeadow
+(Mount Hyjal) Pattern: Demonheart Leggings on Wowhead Profit / craft + 404 +404 gold 1 listed Pattern
+— Pays back — I have this recipe Manaflare Pants Tailoring · skill 300 Easy · 1 /5 Pattern: Manaflare
+Pants · Vendor: Aisarra Nightmeadow (Mount Hyjal) Pattern: Manaflare Pants on Wowhead Profit / craft
++ 309 +309 gold 1 listed Pattern — Pays back — I have this recipe Gloves of Spell Mastery Tailoring ·
+skill 295 Easy · 1 /5 On the auction house now: 64 95 64 gold 95 silver Pattern: Gloves of Spell Mastery
+· Drop: Tomb Horror (Naxxramas) 0.25%; Blackhand Assassin (Blackrock Spire) 0.02% +5 more Pattern: Gloves
+of Spell Mastery on Wowhead Profit / craft + 26 17 +26 gold 17 silver Pattern 64 95 64 gold 95 silver
+Pays back 3 crafts I have this recipe Mooncloth Circlet Tailoring · skill 280 Easy · 1 /5 On the auction
+house now: 15 4 15 gold 4 silver Pattern: Mooncloth Circlet · Drop: Vilebranch Speaker (Zul&#x27;Gurub)
+0.15%; Soulflayer (Zul&#x27;Gurub) 0.04% +6 more Pattern: Mooncloth Circlet on Wowhead Profit / craft
++ 80 57 +80 gold 57 silver 3 listed Pattern 15 4 15 gold 4 silver Pays back 1 craft I have this recipe
+Venomspew Footpads Tailoring · skill 295 Easy · 1 /5 Pattern: Venomspew Footpads · Vendor: Mishta (Silithus)
+7 50 7 gold 50 silver Pattern: Venomspew Footpads on Wowhead Profit / craft + 23 20 +23 gold 20 silver
+Pattern 7 50 7 gold 50 silver Pays back 1 craft I have this recipe Bottomless Bag Tailoring · skill 300
+Easy · 1 /5 On the auction house now: 88 88 gold Pattern: Bottomless Bag · Drop: Dreamroarer (Feralas)
+0.1%; Hive&#x27;Regal Hive Lord (Silithus) 0.02% Pattern: Bottomless Bag on Wowhead Profit / craft +
+172 +172 gold 1 listed Pattern 88 88 gold Pays back 1 craft I have this recipe Argent Shoulders Tailoring
+· skill 290 Easy · 1 /5 Pattern: Argent Shoulders · Vendor: Quartermaster Miranda Breechlock (Eastern
+Plaguelands) 4 4 gold ; Argent Quartermaster Hasana (Tirisfal Glades) 4 4 gold +1 more Pattern: Argent
+Shoulders on Wowhead Profit / craft + 143 +143 gold 1 listed Pattern 4 4 gold Pays back 1 craft I have
+this recipe Fel Cape Tailoring · skill 300 Source not confirmed Pattern: Fel Cape · source not listed
+yet Pattern: Fel Cape on Wowhead Profit / craft + 87 29 +87 gold 29 silver 6 listed Pattern — Pays back
+— I have this recipe Mooncloth Shoulders Tailoring · skill 275 Easy · 1 /5 On the auction house now:
+5 5 gold Pattern: Mooncloth Shoulders · Drop: Huntsman Radley (Western Plaguelands) 0.06%; Necromancer
+(Eastern Plaguelands) 0.06% +1 more Pattern: Mooncloth Shoulders on Wowhead Profit / craft + 15 61 +15
+gold 61 silver 6 listed Pattern 5 5 gold Pays back 1 craft I have this recipe Cenarion Herb Bag Tailoring
+· skill 230 Easy · 1 /5 Pattern: Cenarion Herb Bag · Vendor: Mishta (Silithus) 2 2 gold Pattern: Cenarion
+Herb Bag on Wowhead Profit / craft + 7 74 +7 gold 74 silver Pattern 2 2 gold Pays back 1 craft I have
+this recipe Cloak of Earth and Sky Tailoring · skill 300 Source not confirmed Pattern: Cloak of Earth
+and Sky · source not listed yet Pattern: Cloak of Earth and Sky on Wowhead Profit / craft + 91 10 +91
+gold 10 silver 4 listed Pattern — Pays back — I have this recipe Mooncloth Robe Tailoring · skill 275
+Easy · 1 /5 On the auction house now: 39 99 39 gold 99 silver Pattern: Mooncloth Robe · Vendor: Shen&#x27;dralar
+Provisioner (Dire Maul) 4 4 gold Pattern: Mooncloth Robe on Wowhead Profit / craft + 29 79 +29 gold 79
+silver 2 listed Pattern 4 4 gold Pays back 1 craft I have this recipe Wisdom of the Timbermaw Tailoring
+· skill 255 Easy · 1 /5 Pattern: Wisdom of the Timbermaw · Vendor: Meilosh (Felwood) 2 20 2 gold 20 silver
+Pattern: Wisdom of the Timbermaw on Wowhead Profit / craft + 5 66 +5 gold 66 silver Pattern 2 20 2 gold
+20 silver Pays back 1 craft I have this recipe Big Bag of Enchantment Tailoring · skill 255 Easy · 1
+/5 On the auction house now: 12 12 gold Pattern: Big Bag of Enchantment · Drop: Magister Kalendris (Dire
+Maul) 15% Pattern: Big Bag of Enchantment on Wowhead Profit / craft + 4 42 +4 gold 42 silver Pattern
+12 12 gold Pays back 3 crafts I have this recipe Runed Stygian Boots Tailoring · skill 285 Easy · 1 /5
+On the auction house now: 40 98 40 gold 98 silver Pattern: Runed Stygian Boots · Object: Decoded True
+Believer Clippings Pattern: Runed Stygian Boots on Wowhead Profit / craft + 4 27 +4 gold 27 silver Pattern
+40 98 40 gold 98 silver Pays back 10 crafts I have this recipe Stormcloth Boots Tailoring · skill 205
+Easy · 1 /5 On the auction house now: 60 60 silver Pattern: Stormcloth Boots · source not listed yet
+Pattern: Stormcloth Boots on Wowhead Profit / craft + 3 86 +3 gold 86 silver Pattern 60 60 silver Pays
+back 1 craft I have this recipe Show all 98 All Tailoring recipes (414) Every Tailoring recipe in WoW
+Forever with its skill colours (orange, yellow, green, grey), reagents and where to learn it. Trainer
+fees are what the trainer charges; vendor prices are the pattern price. Apprentice · learn at 1–49 29
+recipes Bolt of Linen Cloth 1 25 37 50 2× Linen Cloth Trainer Brown Linen Shirt 1 35 47 60 1× Bolt of
+Linen Cloth, 1× Coarse Thread Trainer Linen Cloak 1 35 47 60 1× Bolt of Linen Cloth, 1× Coarse Thread
+Trainer White Linen Shirt 1 35 47 60 1× Bolt of Linen Cloth, 1× Coarse Thread, 1× Bleach Trainer · 25
+25 copper Simple Linen Pants 1 40 50 60 1× Bolt of Linen Cloth, 1× Coarse Thread Trainer Linen Reagent
+Bag New 5 30 47 65 6× Bolt of Linen Cloth, 6× Coarse Thread Pattern: Linen Reagent Bag · Vendor: Dani&#x27;ill
+(Darnassus, Alliance) 1 50 1 silver 50 copper ; Borya (Orgrimmar, Horde) 1 50 1 silver 50 copper +29
+more Linen Bag 5 30 47 65 3× Bolt of Linen Cloth, 3× Coarse Thread Trainer · 1 1 silver Brown Linen Vest
+10 45 57 70 1× Bolt of Linen Cloth, 1× Coarse Thread Trainer · 50 50 copper Linen Belt 10 50 67 85 1×
+Bolt of Linen Cloth, 1× Coarse Thread Trainer · 50 50 copper Faction Banner New 20 20 22 25 1× Bolt of
+Linen Cloth, 1× Coarse Thread Trainer · 1 5 1 silver 5 copper Faction Banner New 20 20 22 25 1× Bolt
+of Linen Cloth, 1× Coarse Thread Trainer · 1 5 1 silver 5 copper Simple Linen Boots 20 50 67 85 2× Bolt
+of Linen Cloth, 1× Light Leather, 1× Coarse Thread Trainer · 50 50 copper Red Linen Robe 25 50 67 85
+3× Bolt of Linen Cloth, 2× Coarse Thread, 2× Red Dye Pattern: Red Linen Robe · World drop, mobs level
+5–25 Blue Linen Shirt 25 50 67 85 2× Bolt of Linen Cloth, 1× Coarse Thread, 1× Blue Dye Trainer · 50
+50 copper Brown Linen Pants 25 50 67 85 2× Bolt of Linen Cloth, 1× Coarse Thread Trainer · 50 50 copper
+Brown Linen Robe 25 50 67 85 3× Bolt of Linen Cloth, 1× Coarse Thread Trainer · 50 50 copper Heavy Linen
+Gloves 25 50 67 85 2× Bolt of Linen Cloth, 1× Coarse Thread Trainer · 1 1 silver Red Linen Shirt 25 50
+67 85 2× Bolt of Linen Cloth, 1× Coarse Thread, 1× Red Dye Trainer · 50 50 copper Simple Dress 25 50
+67 85 2× Bolt of Linen Cloth, 1× Coarse Thread, 1× Blue Dye, 1× Bleach Trainer · 50 50 copper White Linen
+Robe 25 50 67 85 3× Bolt of Linen Cloth, 1× Coarse Thread, 1× Bleach Trainer · 50 50 copper Blue Linen
+Vest 35 60 77 95 3× Bolt of Linen Cloth, 1× Coarse Thread, 1× Blue Dye Pattern: Blue Linen Vest · Vendor:
+Valdaron (Darkshore, Alliance) 2 2 silver , limited ; Borya (Orgrimmar, Horde) 2 2 silver , limited +2
+more Red Linen Vest 35 60 77 95 3× Bolt of Linen Cloth, 1× Coarse Thread, 1× Red Dye Pattern: Red Linen
+Vest · World drop, mobs level 5–25 Green Linen Bracers 35 60 77 95 3× Bolt of Linen Cloth, 2× Coarse
+Thread, 1× Green Dye Trainer · 2 2 silver Reinforced Linen Cape 35 60 77 95 2× Bolt of Linen Cloth, 3×
+Coarse Thread Trainer · 2 2 silver Barbaric Linen Vest 40 65 82 100 4× Bolt of Linen Cloth, 1× Light
+Leather, 1× Fine Thread Trainer · 3 3 silver Green Linen Shirt 40 65 82 100 3× Bolt of Linen Cloth, 1×
+Fine Thread, 1× Green Dye Trainer · 2 2 silver Linen Boots 40 65 82 100 3× Bolt of Linen Cloth, 1× Coarse
+Thread, 1× Light Leather Trainer · 2 2 silver Blue Linen Robe 45 70 87 105 4× Bolt of Linen Cloth, 2×
+Coarse Thread, 2× Blue Dye Pattern: Blue Linen Robe · Vendor: Elynna (Darnassus, Alliance) 3 3 silver
+, limited ; Andrew Hilbert (Silverpine Forest, Horde) 3 3 silver , limited +3 more Handstitched Linen
+Britches 45 70 87 105 4× Bolt of Linen Cloth, 2× Fine Thread Trainer · 3 3 silver Journeyman · learn
+at 50–124 98 recipes Novice Arcanist&#x27;s Sash New 50 55 55 55 8× Bolt of Linen Cloth, 2× Fine Thread,
+2× Minor Mana Potion Pattern: Novice Arcanist&#x27;s Sash · source not listed yet Novice Ardent&#x27;s
+Sash New 50 55 55 55 12× Bolt of Linen Cloth, 2× Fine Thread, 2× Minor Healing Potion Pattern: Novice
+Ardent&#x27;s Sash · source not listed yet Azure Stormsewn Cord New 50 55 57 60 3× Bolt of Linen Cloth,
+3× Coarse Thread Pattern: Azure Stormsewn Cord · Vendor: Vayn Moongaze (Zephras Isle) 9 50 9 silver 50
+copper Azure Stormsewn Cuffs New 50 55 57 60 3× Bolt of Linen Cloth, 3× Coarse Thread Pattern: Azure
+Stormsewn Cuffs · Vendor: Vayn Moongaze (Zephras Isle) 9 50 9 silver 50 copper Cloudy Stormsewn Cord
+New 50 55 57 60 3× Bolt of Linen Cloth, 3× Coarse Thread Pattern: Cloudy Stormsewn Cord · Vendor: Vayn
+Moongaze (Zephras Isle) 9 50 9 silver 50 copper Cloudy Stormsewn Cuffs New 50 55 57 60 3× Bolt of Linen
+Cloth, 3× Coarse Thread Pattern: Cloudy Stormsewn Cuffs · Vendor: Vayn Moongaze (Zephras Isle) 9 50 9
+silver 50 copper Red Linen Bag 50 75 92 110 4× Bolt of Linen Cloth, 1× Fine Thread, 1× Red Dye Pattern:
+Red Linen Bag · Vendor: Valdaron (Darkshore, Alliance) 2 2 silver , limited ; Mahu (Thunder Bluff, Horde)
+2 2 silver , limited +2 more · Drop: Defias Looter (Westfall) 1.94%; Pyrewood Tailor (Silverpine Forest)
+1.1% Simple Kilt 50 75 92 110 4× Bolt of Linen Cloth, 1× Fine Thread Trainer · 3 3 silver Woolen Bag
+50 75 92 110 3× Bolt of Woolen Cloth, 1× Fine Thread Trainer · 2 2 silver Azure Stormsewn Handwraps New
+55 60 62 65 4× Bolt of Linen Cloth, 4× Coarse Thread Pattern: Azure Stormsewn Handwraps · Vendor: Vayn
+Moongaze (Zephras Isle) 11 11 silver Azure Stormsewn Shoes New 55 60 62 65 4× Bolt of Linen Cloth, 3×
+Coarse Thread Pattern: Azure Stormsewn Shoes · Vendor: Vayn Moongaze (Zephras Isle) 11 11 silver Cloudy
+Stormsewn Handwraps New 55 60 62 65 4× Bolt of Linen Cloth, 4× Coarse Thread Pattern: Cloudy Stormsewn
+Handwraps · Vendor: Vayn Moongaze (Zephras Isle) 11 11 silver Cloudy Stormsewn Shoes New 55 60 62 65
+4× Bolt of Linen Cloth, 3× Coarse Thread Pattern: Cloudy Stormsewn Shoes · Vendor: Vayn Moongaze (Zephras
+Isle) 11 11 silver Bolt of Woolen Cloth 55 70 77 85 3× Wool Cloth Trainer · 1 1 silver Soft-soled Linen
+Boots 55 80 97 115 5× Bolt of Linen Cloth, 2× Light Leather, 1× Fine Thread Trainer · 3 3 silver Woolen
+Cape 55 80 97 115 1× Bolt of Woolen Cloth, 1× Fine Thread Trainer · 2 50 2 silver 50 copper Azure Stormsewn
+Leggings New 60 65 67 70 5× Bolt of Linen Cloth, 2× Coarse Thread Pattern: Azure Stormsewn Leggings ·
+Vendor: Vayn Moongaze (Zephras Isle) 13 15 13 silver 15 copper Azure Stormsewn Vest New 60 65 67 70 5×
+Bolt of Linen Cloth, 2× Coarse Thread Pattern: Azure Stormsewn Vest · Vendor: Vayn Moongaze (Zephras
+Isle) 13 15 13 silver 15 copper Cloudy Stormsewn Leggings New 60 65 67 70 5× Bolt of Linen Cloth, 2×
+Coarse Thread Pattern: Cloudy Stormsewn Leggings · Vendor: Vayn Moongaze (Zephras Isle) 13 15 13 silver
+15 copper Cloudy Stormsewn Vest New 60 65 67 70 5× Bolt of Linen Cloth, 2× Coarse Thread Pattern: Cloudy
+Stormsewn Vest · Vendor: Vayn Moongaze (Zephras Isle) 13 15 13 silver 15 copper Flame Boots New 60 85
+102 120 8× Bolt of Woolen Cloth, 2× Fine Thread, 2× Cerulean Dye, 1× Fire Oil Pattern: Flame Boots ·
+30 Merchant&#x27;s Favor · Vendor: Mivin Shadowweave (Redridge Mountains, Alliance) ; Jim&#x27;bek (The
+Barrens, Horde) Pearly Boots New 60 85 102 120 8× Bolt of Woolen Cloth, 2× Fine Thread, 2× Cerulean Dye,
+1× Small Lustrous Pearl Pattern: Pearly Boots · 30 Merchant&#x27;s Favor · Vendor: Mivin Shadowweave
+(Redridge Mountains, Alliance) ; Jim&#x27;bek (The Barrens, Horde) Pristine Boots New 60 85 102 120 8×
+Bolt of Woolen Cloth, 2× Fine Thread, 2× Cerulean Dye, 1× Pristine Leather Pattern: Pristine Boots ·
+30 Merchant&#x27;s Favor · Vendor: Mivin Shadowweave (Redridge Mountains, Alliance) ; Jim&#x27;bek (The
+Barrens, Horde) Shadow Boots New 60 85 102 120 8× Bolt of Woolen Cloth, 2× Fine Thread, 2× Cerulean Dye,
+1× Shadowgem Pattern: Shadow Boots · 30 Merchant&#x27;s Favor · Vendor: Mivin Shadowweave (Redridge Mountains,
+Alliance) ; Jim&#x27;bek (The Barrens, Horde) Shining Boots New 60 85 102 120 8× Bolt of Woolen Cloth,
+2× Fine Thread, 2× Cerulean Dye, 1× Pyrite Pattern: Shining Boots · 30 Merchant&#x27;s Favor · Vendor:
+Mivin Shadowweave (Redridge Mountains, Alliance) ; Jim&#x27;bek (The Barrens, Horde) Silky Boots New
+60 85 102 120 8× Bolt of Woolen Cloth, 2× Fine Thread, 2× Cerulean Dye, 1× Spider&#x27;s Silk Pattern:
+Silky Boots · 30 Merchant&#x27;s Favor · Vendor: Mivin Shadowweave (Redridge Mountains, Alliance) ; Jim&#x27;bek
+(The Barrens, Horde) Green Woolen Vest 60 85 102 120 2× Bolt of Woolen Cloth, 2× Fine Thread, 1× Green
+Dye Trainer · 3 3 silver Heavy Woolen Gloves 60 85 102 120 3× Bolt of Woolen Cloth, 1× Fine Thread Trainer
+· 4 4 silver Woolen Reagent Bag New 70 75 92 110 3× Bolt of Woolen Cloth, 1× Fine Thread, 1× Cerulean
+Dye Pattern: Woolen Reagent Bag · Vendor: Dani&#x27;ill (Darnassus, Alliance) 2 50 2 silver 50 copper
+; Borya (Orgrimmar, Horde) 2 50 2 silver 50 copper +29 more Colorful Kilt 70 95 112 130 5× Bolt of Woolen
+Cloth, 3× Red Dye, 1× Fine Thread Pattern: Colorful Kilt · Drop: Azzere the Skyblade (The Barrens) 0.16%;
+Klaven Mortwake (Westfall) 0.14% +1 more Pearl-clasped Cloak 70 95 112 130 3× Bolt of Woolen Cloth, 2×
+Fine Thread, 1× Small Lustrous Pearl Trainer · 4 4 silver Woolen Boots 70 95 112 130 4× Bolt of Woolen
+Cloth, 2× Fine Thread, 2× Light Leather Trainer · 3 3 silver Filigreed Flame Gown New 75 80 80 80 8×
+Bolt of Woolen Cloth, 4× Fine Thread, 2× Cerulean Dye, 2× Fire Oil Pattern: Filigreed Flame Gown · Drop:
+Fel Steed (Shadowfang Keep) 0.04%; Rhahk&#x27;Zor (The Deadmines) 0.03% +4 more Filigreed Pearly Gown
+New 75 80 80 80 8× Bolt of Woolen Cloth, 4× Fine Thread, 2× Cerulean Dye, 2× Small Lustrous Pearl Pattern:
+Filigreed Pearly Gown · Drop: Fel Steed (Shadowfang Keep) 0.06%; Bazzalan (Ragefire Chasm) 0.02% +1 more
+Filigreed Pristine Gown New 75 80 80 80 8× Bolt of Woolen Cloth, 4× Fine Thread, 2× Cerulean Dye, 2×
+Pristine Leather Pattern: Filigreed Pristine Gown · Drop: Fel Steed (Shadowfang Keep) 0.02%; Sneed (The
+Deadmines) 0.02% Filigreed Shadow Gown New 75 80 80 80 8× Bolt of Woolen Cloth, 4× Fine Thread, 2× Cerulean
+Dye, 2× Shadowgem Pattern: Filigreed Shadow Gown · Drop: Fel Steed (Shadowfang Keep) 0.05%; Bazzalan
+(Ragefire Chasm) 0.04% +2 more Filigreed Shining Gown New 75 80 80 80 8× Bolt of Woolen Cloth, 4× Fine
+Thread, 2× Cerulean Dye, 2× Pyrite Pattern: Filigreed Shining Gown · Drop: Bazzalan (Ragefire Chasm)
+0.02%; Fel Steed (Shadowfang Keep) 0.01% +2 more Filigreed Silky Gown New 75 80 80 80 8× Bolt of Woolen
+Cloth, 4× Fine Thread, 2× Cerulean Dye, 2× Spider&#x27;s Silk Pattern: Filigreed Silky Gown · Drop: Fel
+Steed (Shadowfang Keep) 0.02%; Gilnid (The Deadmines) 0.01% +3 more Red Woolen Boots 75 80 97 115 4×
+Bolt of Woolen Cloth, 2× Light Leather, 1× Fine Thread, 2× Red Dye Pattern: Red Woolen Boots · Drop:
+Rocklance (The Barrens) 0.32%; Brawler (Loch Modan) 0.24% +1 more Green Woolen Robe 75 90 107 125 3×
+Bolt of Woolen Cloth, 2× Fine Thread, 1× Green Dye Source not listed yet Blue Overalls 75 100 117 135
+4× Bolt of Woolen Cloth, 2× Fine Thread, 2× Blue Dye Pattern: Blue Overalls · Vendor: Alexandra Bolero
+(Stormwind City, Alliance) 4 4 silver , limited ; Borya (Orgrimmar, Horde) 4 4 silver , limited +2 more
+Flame Gloves New 75 100 117 135 6× Bolt of Woolen Cloth, 4× Fine Thread, 3× Cerulean Dye, 2× Fire Oil
+Pattern: Flame Gloves · 30 Merchant&#x27;s Favor · Vendor: Mivin Shadowweave (Redridge Mountains, Alliance)
+; Jim&#x27;bek (The Barrens, Horde) Green Woolen Bag 75 100 117 135 5× Bolt of Woolen Cloth, 1× Green
+Dye, 1× Fine Thread Pattern: Green Woolen Bag · Drop: Swinegart Spearhide (The Barrens) 0.54%; Riverpaw
+Overseer (Westfall) 0.34% +1 more Pearly Gloves New 75 100 117 135 6× Bolt of Woolen Cloth, 4× Fine Thread,
+3× Cerulean Dye, 2× Small Lustrous Pearl Pattern: Pearly Gloves · 30 Merchant&#x27;s Favor · Vendor:
+Mivin Shadowweave (Redridge Mountains, Alliance) ; Jim&#x27;bek (The Barrens, Horde) Pristine Gloves
+New 75 100 117 135 6× Bolt of Woolen Cloth, 4× Fine Thread, 3× Cerulean Dye, 2× Pristine Leather Pattern:
+Pristine Gloves · 30 Merchant&#x27;s Favor · Vendor: Mivin Shadowweave (Redridge Mountains, Alliance)
+; Jim&#x27;bek (The Barrens, Horde) Shadow Gloves New 75 100 117 135 6× Bolt of Woolen Cloth, 4× Fine
+Thread, 3× Cerulean Dye, 2× Shadowgem Pattern: Shadow Gloves · 30 Merchant&#x27;s Favor · Vendor: Mivin
+Shadowweave (Redridge Mountains, Alliance) ; Jim&#x27;bek (The Barrens, Horde) Shining Gloves New 75
+100 117 135 6× Bolt of Woolen Cloth, 4× Fine Thread, 3× Cerulean Dye, 2× Pyrite Pattern: Shining Gloves
 · 30 Merchant&#x27;s Favor · Vendor: Mivin Shadowweave (Redridge Mountains, Alliance) ; Jim&#x27;bek
 (The Barrens, Horde) Silky Gloves New 75 100 117 135 6× Bolt of Woolen Cloth, 4× Fine Thread, 3× Cerulean
 Dye, 2× Spider&#x27;s Silk Pattern: Silky Gloves · 30 Merchant&#x27;s Favor · Vendor: Mivin Shadowweave
@@ -1004,33 +1010,35 @@ WoW Forever game data. Training fees and the patterns behind new recipes: Wowhea
 database. Vendor prices: Blizzard Game Data API. Auction prices: Blizzard Game Data API, refreshed hourly;
 today&#x27;s medians are on WoW Forever auction house prices . Which Tailoring items are worth wearing?
 Best Tailoring crafted gear by level , with the specs each piece suits. Questions players ask How much
-gold does it cost to level Tailoring 1–300 in WoW Forever? At least 262g on the US Alliance auction house
-(November 23, 2026), following the cheapest route above: 249g in reagents plus 13g 31s in recipe training,
-patterns and profession ranks; Demonic Rune not on the auction house yet, so that part is not counted.
-Switch region and faction in the calculator for your market, or limit it to trainer recipes only, which
-stops at 255 for about 250g. If you would rather skip it, a Tailoring mats kit for 1–300 costs $465.33
-(US) and done-for-you Tailoring leveling 1–300 costs $227.82 (US). How many crafts does Tailoring 1–300
-take? 452 crafts on the default route, counting the expected misses once a recipe turns yellow or green.
-Type your current skill in the calculator to see what is left. What is the fastest way to level Tailoring
-in WoW Forever? Craft the cheapest orange recipe until it turns yellow, then switch: the route above
-does that for every skill point, using trainer recipes plus the patterns your faction can buy or earn.
-It starts with Brown Linen Shirt, Simple Linen Pants and Linen Belt. What is new for Tailoring in WoW
-Forever? Compared with Classic, WoW Forever Tailoring adds 180 recipes that are new in WoW Forever, camp
-objects (Faction Banner at 20, Spinning Wheel at 140 and Loom at 300), 67 patterns bought with Merchant&#x27;s
-Favor from the profession quartermaster and Tailoring Certification at 300, which unlocks the title “the
-Tailor”. Classic Tailoring guides miss these, and some Classic recipes now use different reagents. Where
-are the Tailoring trainers in WoW Forever? Every Tailoring trainer is listed above with zone and /way
-coordinates. For skill above 200 (Artisan) go to Timothy Worthington in Dustwallow Marsh and Daryl Stack
-in Hillsbrad Foothills. Can buying WoW Forever gold or Tailoring leveling get my account banned? Blizzard&#x27;s
-Terms of Use forbid buying gold or paying someone to play your account, and Blizzard can act against
-accounts that do. It can, and no seller can rule that out. Gold comes by Auction House with no account
-access, or by manual farm where a player logs in to your character; done-for-you leveling means a Timesaver
-player logs into your account. Read what the risk is and how we handle it at timesaver.gg/account-safety#wow-forever.
-Where can I buy WoW Forever gold? Timesaver.gg sells WoW Forever gold for US and EU at timesaver.gg/products/wow-forever-gold.
-Pick any amount up to 900 gold, then choose Auction House or manual farm delivery. How is WoW Forever
-gold delivered? You choose at checkout. Auction House: you list any item on the Auction House for the
-gold amount and our player buys it, with no account access, in about 2 hours. Manual farm: a player logs
-in to your character and farms the gold, piloted or over remote desktop, in 1–3 days. How much does WoW
-Forever gold cost? Prices are per 100 gold and change with the market; the current price for your region
-is shown on the WoW Forever gold page before you pay. What Tailoring cooldowns are there in WoW Forever?
-Mooncloth every 4 days. The cooldown table above prices each one at live auction house medians.
+gold does it cost to level Tailoring 1–300 in WoW Forever? About 461g on the US Alliance auction house
+(December 11, 2026), following the cheapest route above: 429g in reagents plus 31g 69s in recipe training,
+patterns and profession ranks. Switch region and faction in the calculator for your market, or limit
+it to trainer recipes only, which stops at 255 for about 239g. If you would rather skip it, a Tailoring
+mats kit for 1–300 costs $465.33 (US) and done-for-you Tailoring leveling 1–300 costs $227.82 (US). How
+many crafts does Tailoring 1–300 take? 418 crafts on the default route, counting the expected misses
+once a recipe turns yellow or green. Type your current skill in the calculator to see what is left. What
+is the fastest way to level Tailoring in WoW Forever? Craft the cheapest orange recipe until it turns
+yellow, then switch: the route above does that for every skill point, using trainer recipes plus the
+patterns your faction can buy or earn. It starts with Bolt of Linen Cloth, Linen Belt and Woolen Cape.
+What is new for Tailoring in WoW Forever? Compared with Classic, WoW Forever Tailoring adds 180 recipes
+that are new in WoW Forever, camp objects (Faction Banner at 20, Spinning Wheel at 140 and Loom at 300),
+67 patterns bought with Merchant&#x27;s Favor from the profession quartermaster and Tailoring Certification
+at 300, which unlocks the title “the Tailor”. Classic Tailoring guides miss these, and some Classic recipes
+now use different reagents. Where are the Tailoring trainers in WoW Forever? Every Tailoring trainer
+is listed above with zone and /way coordinates. For skill above 200 (Artisan) go to Timothy Worthington
+in Dustwallow Marsh and Daryl Stack in Hillsbrad Foothills. Can buying WoW Forever gold or Tailoring
+leveling get my account banned? Blizzard&#x27;s Terms of Use forbid buying gold or paying someone to
+play your account, and Blizzard can act against accounts that do. It can, and no seller can rule that
+out. Gold comes by Auction House with no account access, or by manual farm where a player logs in to
+your character; done-for-you leveling means a Timesaver player logs into your account. Read what the
+risk is and how we handle it at timesaver.gg/account-safety#wow-forever. Where can I buy WoW Forever
+gold? Timesaver.gg sells WoW Forever gold for US and EU at timesaver.gg/products/wow-forever-gold. Pick
+any amount from 10 to 5,000 gold (manual farm up to 900), then choose Auction House or manual farm delivery.
+How is WoW Forever gold delivered? You choose at checkout. Auction House: you list any item on the Auction
+House for the gold amount and our player buys it, with no account access, in about 2 hours. Manual farm:
+a player logs in to your character and farms the gold, piloted or over remote desktop, in 1–3 days. How
+much does WoW Forever gold cost? Prices are per 100 gold and change with the market; the current price
+for your region is shown on the WoW Forever gold page before you pay. What Tailoring cooldowns are there
+in WoW Forever? Mooncloth every 4 days. The cooldown table above prices each one at live auction house
+medians. ← All WoW Forever tools Skip the farm for mats Buy WoW Forever gold and level your profession
+on your own schedule. from $ 2.66 USD Buy WoW Forever gold
